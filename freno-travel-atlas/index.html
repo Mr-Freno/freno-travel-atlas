@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freno的漫游档案 · An Atlas of Places</title>
+  <meta name="description" content="按国家、省份、城市分级归档的旅行照片与记录。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231c1b19'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23e8dfcf' stroke-width='1.4'/%3E%3Cpath d='M15 32h34M32 15v34' stroke='%23e8dfcf' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23a6482f'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = "assets/css/style.css" + (location.search || "");
+      document.head.appendChild(link);
+    })();
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="回到首页">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">Freno的漫游档案</span>
+      <span class="brand__en">ATLAS</span>
+    </a>
+    <nav class="topnav" aria-label="主导航">
+      <a href="#/" data-nav="home">首页</a>
+      <a href="#/countries" data-nav="countries">地点索引</a>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">
+        <span class="theme-toggle__dot"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <span class="footer__logo">ATLAS <span>·</span> Freno的漫游档案</span>
+      <span class="footer__note" id="footerNote"></span>
+      <a class="footer__top" href="#/">回到首页 ↑</a>
+    </div>
+    <div class="footer__big" aria-hidden="true">KEEP THE PLACES</div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox__scrim" data-close="lightbox"></div>
+    <button type="button" class="lightbox__close" data-close="lightbox" aria-label="关闭图片">✕</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__arrow lightbox__arrow--prev" id="lightboxPrev" aria-label="上一张">←</button>
+    <button type="button" class="lightbox__arrow lightbox__arrow--next" id="lightboxNext" aria-label="下一张">→</button>
+    <span class="lightbox__counter" id="lightboxCounter"></span>
+  </div>
+
+  <script>
+    (function () {
+      function load(src, done) {
+        var s = document.createElement("script");
+        s.src = src + (location.search || "");
+        if (done) s.onload = done;
+        document.body.appendChild(s);
+      }
+      load("data/trips.js", function () { load("assets/js/app.js"); });
+    })();
+  </script>
+</body>
+</html>

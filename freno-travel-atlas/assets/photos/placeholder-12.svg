@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C3D8DC"/><stop offset="100%" stop-color="#7FA6B0"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".16"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#sky)"/>
+  <g fill="none" stroke="#2E4A52" stroke-width="1" opacity=".12">
+    <path d="M200 0V1500M400 0V1500M600 0V1500M800 0V1500M1000 0V1500"/>
+    <path d="M0 300H1200M0 600H1200M0 900H1200M0 1200H1200"/>
+  </g>
+  
+  <circle cx="840" cy="470" r="132" fill="#F0EEDD" opacity=".9"/>
+  <path d="M0 980 L260 700 L450 880 L700 590 L960 900 L1200 700 L1200 1500 L0 1500Z" fill="#5B8691" opacity=".72"/>
+  <path d="M0 1140 L220 940 L480 1120 L760 830 L1020 1100 L1200 960 L1200 1500 L0 1500Z" fill="#2E4A52" opacity=".62"/>
+  <path d="M0 1330 L340 1190 L640 1320 L920 1150 L1200 1290 L1200 1500 L0 1500Z" fill="#2E4A52" opacity=".9"/>
+  <rect width="1200" height="1500" fill="url(#vignette)"/>
+  <rect width="1200" height="1500" filter="url(#grain)" opacity=".13" style="mix-blend-mode:multiply"/>
+  <g fill="#2E4A52" font-family="monospace" opacity=".72">
+    <rect x="56" y="56" width="1088" height="1388" fill="none" stroke="#2E4A52" stroke-width="1" opacity=".45"/>
+    <text x="88" y="112" font-size="20" letter-spacing="6">ATLAS / PLACEHOLDER 12</text>
+    <text x="88" y="142" font-size="15" letter-spacing="3" opacity=".8">REPLACE THIS IMAGE WITH YOUR PHOTO</text>
+    <text x="1112" y="1426" font-size="20" letter-spacing="5" text-anchor="end">12 / 14</text>
+  </g>
+</svg>
